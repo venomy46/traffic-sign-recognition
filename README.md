@@ -155,7 +155,8 @@ This project is open source and available under the MIT License.
 
 ## Author
 
-Your Name/Organization
+**SRIKANTH M**  
+USN: IJT22CS156
 
 ## Acknowledgments
 
